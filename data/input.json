@@ -1,0 +1,37 @@
+[
+    {
+        "title": "Title1",
+        "artist": "Artist A",
+        "genre": "Rock",
+        "duration": 240,
+        "bpm": 120
+    },
+    {
+        "title": "Title2",
+        "artist": "Artist B",
+        "genre": "Pop",
+        "duration": 210,
+        "bpm": 100
+    },
+    {
+        "title": "Title3",
+        "artist": "Artist C",
+        "genre": "Rock",
+        "duration": 310,
+        "bpm": 140
+    },
+    {
+        "title": "Title4",
+        "artist": "Artist A",
+        "genre": "Electronic",
+        "duration": 180,
+        "bpm": 128
+    },
+    {
+        "title": "Title5",
+        "artist": "Artist D",
+        "genre": "Pop",
+        "duration": 260,
+        "bpm": 90
+    }
+]
